@@ -1,0 +1,103 @@
+/* Section.module.css */
+
+.section {
+  width: 100%;
+}
+
+/* Sizes */
+.sm {
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.md {
+  padding-top: var(--space-20);
+  padding-bottom: var(--space-20);
+}
+
+.lg {
+  padding-top: var(--space-24);
+  padding-bottom: var(--space-24);
+}
+
+.xl {
+  padding-top: var(--space-32);
+  padding-bottom: var(--space-32);
+}
+
+/* Backgrounds */
+.ground {
+  background: var(--color-surface-ground);
+}
+
+.card {
+  background: var(--color-surface-card);
+}
+
+.elevated {
+  background: var(--color-surface-elevated);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(8px);
+}
+
+/* Section Header */
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.headerContent {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-top: 2px;
+}
+
+.titles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.action {
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .title {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "llms": [
+    {
+      "name": "ollama",
+      "fullName": "ollama",
+      "description": "Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "stars": 171545,
+      "forks": 0,
+      "language": "Go",
+      "license": "MIT",
+      "url": "https://github.com/ollama/ollama",
+      "topics": [
+        "ollama"
+      ],
+      "pushedAt": "2026-05-17T00:00:36.502Z",
+      "createdAt": "2026-05-17T00:00:36.502Z",
+      "category": "ollama"
+    },
+    {
+      "name": "open-webui",
+      "fullName": "open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "stars": 137358,
+      "forks": 0,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "url": "https://github.com/open-webui/open-webui",
+      "topics": [
+        "open-webui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.496Z",
+      "createdAt": "2026-05-17T00:00:38.496Z",
+      "category": "open-webui"
+    },
+    {
+      "name": "llama.cpp",
+      "fullName": "llama.cpp",
+      "description": "LLM inference in C/C++",
+      "stars": 110467,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "topics": [
+        "llama.cpp"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.011Z",
+      "createdAt": "2026-05-17T00:00:37.011Z",
+      "category": "llama.cpp"
+    },
+    {
+      "name": "vllm",
+      "fullName": "vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "stars": 80204,
+      "forks": 0,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "url": "https://github.com/vllm-project/vllm",
+      "topics": [
+        "vllm"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.511Z",
+      "createdAt": "2026-05-17T00:00:37.511Z",
+      "category": "vllm"
+    },
+    {
+      "name": "LocalAI",
+      "fullName": "LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "stars": 46292,
+      "forks": 0,
+      "language": "Go",
+      "license": "MIT",
+      "url": "https://github.com/mudler/LocalAI",
+      "topics": [
+        "localai"
+      ],
+      "pushedAt": "2026-05-17T00:00:39.014Z",
+      "createdAt": "2026-05-17T00:00:39.014Z",
+      "category": "localai"
+    },
+    {
+      "name": "nano-vllm",
+      "fullName": "nano-vllm",
+      "description": "Nano vLLM",
+      "stars": 13457,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/GeeeekExplorer/nano-vllm",
+      "topics": [
+        "vllm"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.511Z",
+      "createdAt": "2026-05-17T00:00:37.511Z",
+      "category": "vllm"
+    },
+    {
+      "name": "llama-cpp-python",
+      "fullName": "llama-cpp-python",
+      "description": "Python bindings for llama.cpp",
+      "stars": 10307,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/abetlen/llama-cpp-python",
+      "topics": [
+        "llama.cpp"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.011Z",
+      "createdAt": "2026-05-17T00:00:37.011Z",
+      "category": "llama.cpp"
+    },
+    {
+      "name": "ollama-python",
+      "fullName": "ollama-python",
+      "description": "Ollama Python library",
+      "stars": 9999,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/ollama/ollama-python",
+      "topics": [
+        "ollama"
+      ],
+      "pushedAt": "2026-05-17T00:00:36.503Z",
+      "createdAt": "2026-05-17T00:00:36.503Z",
+      "category": "ollama"
+    },
+    {
+      "name": "aibrix",
+      "fullName": "aibrix",
+      "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
+      "stars": 4807,
+      "forks": 0,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "url": "https://github.com/vllm-project/aibrix",
+      "topics": [
+        "vllm"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.511Z",
+      "createdAt": "2026-05-17T00:00:37.511Z",
+      "category": "vllm"
+    },
+    {
+      "name": "vllm-omni",
+      "fullName": "vllm-omni",
+      "description": "A framework for efficient model inference with omni-modality models",
+      "stars": 4781,
+      "forks": 0,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "topics": [
+        "vllm"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.511Z",
+      "createdAt": "2026-05-17T00:00:37.511Z",
+      "category": "vllm"
+    },
+    {
+      "name": "ollama-js",
+      "fullName": "ollama-js",
+      "description": "Ollama JavaScript library",
+      "stars": 4214,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "url": "https://github.com/ollama/ollama-js",
+      "topics": [
+        "ollama"
+      ],
+      "pushedAt": "2026-05-17T00:00:36.503Z",
+      "createdAt": "2026-05-17T00:00:36.503Z",
+      "category": "ollama"
+    },
+    {
+      "name": "mcpo",
+      "fullName": "mcpo",
+      "description": "A simple, secure MCP-to-OpenAPI proxy server",
+      "stars": 4198,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/open-webui/mcpo",
+      "topics": [
+        "open-webui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.496Z",
+      "createdAt": "2026-05-17T00:00:38.496Z",
+      "category": "open-webui"
+    },
+    {
+      "name": "semantic-router",
+      "fullName": "semantic-router",
+      "description": "System Level Intelligent Router for Mixture-of-Models at Cloud, Data Center and Edge",
+      "stars": 4176,
+      "forks": 0,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "topics": [
+        "vllm"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.511Z",
+      "createdAt": "2026-05-17T00:00:37.511Z",
+      "category": "vllm"
+    },
+    {
+      "name": "chat-ollama",
+      "fullName": "chat-ollama",
+      "description": "ChatOllama is an open-source AI chatbot that brings cutting-edge language models to your fingertips while keeping your data private and secure.",
+      "stars": 3492,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "url": "https://github.com/sugarforever/chat-ollama",
+      "topics": [
+        "ollama"
+      ],
+      "pushedAt": "2026-05-17T00:00:36.503Z",
+      "createdAt": "2026-05-17T00:00:36.503Z",
+      "category": "ollama"
+    },
+    {
+      "name": "Automated-AI-Web-Researcher-Ollama",
+      "fullName": "Automated-AI-Web-Researcher-Ollama",
+      "description": "A python program that turns an LLM, running on Ollama, into an automated researcher, which will with a single query determine focus areas to investigate, do websearches and scrape content from various relevant websites and do research for you all on its own! And more, not limited to but including saving the findings for you!",
+      "stars": 2967,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/TheBlewish/Automated-AI-Web-Researcher-Ollama",
+      "topics": [
+        "ollama"
+      ],
+      "pushedAt": "2026-05-17T00:00:36.503Z",
+      "createdAt": "2026-05-17T00:00:36.503Z",
+      "category": "ollama"
+    },
+    {
+      "name": "open-terminal",
+      "fullName": "open-terminal",
+      "description": "A computer you can curl ⚡",
+      "stars": 2532,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/open-webui/open-terminal",
+      "topics": [
+        "open-webui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.496Z",
+      "createdAt": "2026-05-17T00:00:38.496Z",
+      "category": "open-webui"
+    },
+    {
+      "name": "ik_llama.cpp",
+      "fullName": "ik_llama.cpp",
+      "description": "llama.cpp fork with additional SOTA quants and improved performance",
+      "stars": 2463,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "topics": [
+        "llama.cpp"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.011Z",
+      "createdAt": "2026-05-17T00:00:37.011Z",
+      "category": "llama.cpp"
+    },
+    {
+      "name": "pipelines",
+      "fullName": "pipelines",
+      "description": "Pipelines: Versatile, UI-Agnostic OpenAI-Compatible Plugin Framework ",
+      "stars": 2379,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/open-webui/pipelines",
+      "topics": [
+        "open-webui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.496Z",
+      "createdAt": "2026-05-17T00:00:38.496Z",
+      "category": "open-webui"
+    },
+    {
+      "name": "node-llama-cpp",
+      "fullName": "node-llama-cpp",
+      "description": "Run AI models locally on your machine with node.js bindings for llama.cpp. Enforce a JSON schema on the model output on the generation level",
+      "stars": 2060,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "url": "https://github.com/withcatai/node-llama-cpp",
+      "topics": [
+        "llama.cpp"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.011Z",
+      "createdAt": "2026-05-17T00:00:37.011Z",
+      "category": "llama.cpp"
+    },
+    {
+      "name": "desktop",
+      "fullName": "desktop",
+      "description": "Open WebUI Desktop 🌐",
+      "stars": 1857,
+      "forks": 0,
+      "language": "Svelte",
+      "license": "AGPL-3.0",
+      "url": "https://github.com/open-webui/desktop",
+      "topics": [
+        "open-webui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.496Z",
+      "createdAt": "2026-05-17T00:00:38.496Z",
+      "category": "open-webui"
+    },
+    {
+      "name": "go-llama.cpp",
+      "fullName": "go-llama.cpp",
+      "description": "LLama.cpp golang bindings",
+      "stars": 897,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "url": "https://github.com/go-skynet/go-llama.cpp",
+      "topics": [
+        "llama.cpp"
+      ],
+      "pushedAt": "2026-05-17T00:00:37.011Z",
+      "createdAt": "2026-05-17T00:00:37.011Z",
+      "category": "llama.cpp"
+    },
+    {
+      "name": "LocalAIVoiceChat",
+      "fullName": "LocalAIVoiceChat",
+      "description": "Local AI talk with a custom voice based on Zephyr 7B model. Uses RealtimeSTT with faster_whisper for transcription and RealtimeTTS with Coqui XTTS for synthesis.",
+      "stars": 722,
+      "forks": 0,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "url": "https://github.com/KoljaB/LocalAIVoiceChat",
+      "topics": [
+        "localai"
+      ],
+      "pushedAt": "2026-05-17T00:00:39.014Z",
+      "createdAt": "2026-05-17T00:00:39.014Z",
+      "category": "localai"
+    },
+    {
+      "name": "LocalAIAgentWithRAG",
+      "fullName": "LocalAIAgentWithRAG",
+      "description": "本地大模型相关工具",
+      "stars": 200,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/techwithtim/LocalAIAgentWithRAG",
+      "topics": [
+        "localai"
+      ],
+      "pushedAt": "2026-05-17T00:00:39.014Z",
+      "createdAt": "2026-05-17T00:00:39.014Z",
+      "category": "localai"
+    },
+    {
+      "name": "Tifa-Deepsex-OllamaWebUI",
+      "fullName": "Tifa-Deepsex-OllamaWebUI",
+      "description": "简单的聊天网页，适配思维链模型",
+      "stars": 196,
+      "forks": 0,
+      "language": "HTML",
+      "license": "MIT",
+      "url": "https://github.com/Value99/Tifa-Deepsex-OllamaWebUI",
+      "topics": [
+        "ollama-web-ui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.017Z",
+      "createdAt": "2026-05-17T00:00:38.017Z",
+      "category": "ollama-web-ui"
+    },
+    {
+      "name": "LocalAIVtuber2",
+      "fullName": "LocalAIVtuber2",
+      "description": "Fully local AI vtuber that can see your screen and talk in real time",
+      "stars": 193,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "url": "https://github.com/0Xiaohei0/LocalAIVtuber2",
+      "topics": [
+        "localai"
+      ],
+      "pushedAt": "2026-05-17T00:00:39.014Z",
+      "createdAt": "2026-05-17T00:00:39.014Z",
+      "category": "localai"
+    },
+    {
+      "name": "LocalAI-examples",
+      "fullName": "LocalAI-examples",
+      "description": "LocalAI examples",
+      "stars": 162,
+      "forks": 0,
+      "language": "Bru",
+      "license": "Apache-2.0",
+      "url": "https://github.com/mudler/LocalAI-examples",
+      "topics": [
+        "localai"
+      ],
+      "pushedAt": "2026-05-17T00:00:39.014Z",
+      "createdAt": "2026-05-17T00:00:39.014Z",
+      "category": "localai"
+    },
+    {
+      "name": "ollama4j-web-ui",
+      "fullName": "ollama4j-web-ui",
+      "description": "Web UI for Ollama built in Java with Vaadin, Spring Boot and Ollama4j",
+      "stars": 125,
+      "forks": 0,
+      "language": "Java",
+      "license": "MIT",
+      "url": "https://github.com/ollama4j/ollama4j-web-ui",
+      "topics": [
+        "ollama-web-ui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.017Z",
+      "createdAt": "2026-05-17T00:00:38.017Z",
+      "category": "ollama-web-ui"
+    },
+    {
+      "name": "ollama-webUI",
+      "fullName": "ollama-webUI",
+      "description": "自由化定制的ollama web ui界面",
+      "stars": 100,
+      "forks": 0,
+      "language": "Vue",
+      "license": "MIT",
+      "url": "https://github.com/812781385/ollama-webUI",
+      "topics": [
+        "ollama-web-ui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.017Z",
+      "createdAt": "2026-05-17T00:00:38.017Z",
+      "category": "ollama-web-ui"
+    },
+    {
+      "name": "Orian-Ollama-WebUI",
+      "fullName": "Orian-Ollama-WebUI",
+      "description": "本地大模型相关工具",
+      "stars": 11,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "url": "https://github.com/KarthikeyaKollu/Orian-Ollama-WebUI",
+      "topics": [
+        "ollama-web-ui"
+      ],
+      "pushedAt": "2026-05-17T00:00:38.017Z",
+      "createdAt": "2026-05-17T00:00:38.017Z",
+      "category": "ollama-web-ui"
+    }
+  ],
+  "categories": [
+    {
+      "name": "ollama",
+      "slug": "ollama",
+      "count": 5
+    },
+    {
+      "name": "open-webui",
+      "slug": "open-webui",
+      "count": 5
+    },
+    {
+      "name": "llama.cpp",
+      "slug": "llama-cpp",
+      "count": 5
+    },
+    {
+      "name": "vllm",
+      "slug": "vllm",
+      "count": 5
+    },
+    {
+      "name": "localai",
+      "slug": "localai",
+      "count": 5
+    },
+    {
+      "name": "ollama-web-ui",
+      "slug": "ollama-web-ui",
+      "count": 4
+    }
+  ],
+  "totalCount": 29,
+  "crawledAt": "2026-05-17T00:00:40.300Z",
+  "sources": [
+    "https://github.com"
+  ]
+}

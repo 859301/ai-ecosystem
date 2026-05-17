@@ -1,0 +1,105 @@
+/* SearchBar.module.css */
+
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  transition: all var(--duration-normal) var(--ease-out);
+}
+
+.wrapper:hover {
+  border-color: var(--color-border-hover);
+}
+
+.wrapper:focus-within {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px var(--primary-glow-soft), var(--shadow-glow);
+}
+
+/* Sizes */
+.md {
+  height: 40px;
+  padding: 0 var(--space-4);
+}
+
+.lg {
+  height: 56px;
+  padding: 0 var(--space-5);
+}
+
+.xl {
+  height: 64px;
+  padding: 0 var(--space-6);
+  font-size: 16px;
+}
+
+/* Icon */
+.icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.md .icon { width: 18px; height: 18px; }
+.xl .icon { width: 24px; height: 24px; }
+
+/* Input */
+.input {
+  flex: 1;
+  height: 100%;
+  padding: 0 var(--space-4);
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--color-text-primary);
+  font-size: 14px;
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.lg .input {
+  font-size: 15px;
+}
+
+.xl .input {
+  font-size: 16px;
+}
+
+/* Shortcuts */
+.shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .shortcuts {
+    display: none;
+  }
+}
